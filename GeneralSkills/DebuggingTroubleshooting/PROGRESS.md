@@ -1,33 +1,58 @@
 # Debugging and Troubleshooting (dbg/tbsg) Showcase
 
-I will share tasks and solutions i made which were either primarily to practice dbg/tbsg, or parts from other projects whihc i thought were worth to showcase.
+I will share tasks and solutions i made that were either primarily to practice dbg/tbsg; or parts from other projects which i thought were worth to showcase.
 
 
 ## mcelog.service
 
+
+
+
 <table>
-  <tr>
-    <td><img src="imgs/distroSea_fedora.png" alt="Fedora environment" width="350"></td>
-    <td><img src="imgs/service_list1.png" alt="System service list" width="350"></td>
+
+  <tr> 
+    <th> VM Setup
+    <th> Project Plan
   </tr>
+
+  <tr>
+    <td><img src="imgs/distroSea_fedora.png" alt="Distrosea Fedora VM" width="100"></td>
+    <td><img src="imgs/project_planNANO.png" alt="Project plan" width="100"></td>
+
+  </tr>
+
+  <tr> 
+    <th> Service List
+    <th> mcelog.service details
+    <th> mcelog.service logs 
+  </tr>
+
+  <tr> 
+    <td><img src="imgs/service_list1.png" alt="System service list" width="100"></td>
+    <td><img src="imgs/mcelog_details.png" alt="Service Details" width="100"></td>
+    <td><img src="imgs/mcelog_journal.png" alt="Service logs" width="100"></td>
+
+  </tr>
+
+ <tr> 
+    <th> Restart attempt
+    <th> Log Command List
+    <th> Troubleshooting Research
+  </tr>
+
+  <tr>
+    <td><img src="imgs/mcelog_restarts.png" alt="Restart Service" width="100"></td>
+    <td><img src="imgs/mcelog_flagDualcommand.png" alt="Command list/pipeline "width="100"></td>
+    <td><img src="imgs/mcelog_research.png" alt="Bug Research" width="100"></td>
+    
+
+  </tr>
+  
+
 </table>
 
 
-![alt text](imgs/distroSea_fedora.png)
-![alt text](imgs/service_list1.png)
-![alt text](imgs/project_planNANO.png)
-![alt text](imgs/mcelog_journal.png)
-![alt text](imgs/mcelog_restarts.png)
-![alt text](imgs/mcelog_details.png)
-![alt text](imgs/mcelog_research.png)
-![alt text](imgs/mcelog_flagDualcommand.png)
-## 
 
-- Network security
-- System security
 
-## 
 
-- User management
-- File management
-
+## Next Project
