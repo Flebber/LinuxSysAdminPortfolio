@@ -19,9 +19,9 @@ I created a Project plan from the terminal using nano with the goals of:
 - Interacting with the issue using commands
 
 
-I began by listing all services using `systemctl` then i scrolled through until i found a failed service called: **mcelog.service**. (ref. ***Service List***) 
+I started by listing all services via `systemctl`, then i scrolled through until i found a failed service called: **mcelog.service**. (ref. ***Service List***) 
 
-I wanted to check the properties/details of the service before looking at the logs by running `systemctl show mcelog.service` which gave me insight on the "loaded" status but active Freezerstate meaning the service did try to run but it got froze/cancelled post start. (ref. ***mcelog.service details***)
+I wanted to check the properties/details of the service so i ran `systemctl show mcelog.service`, which gave me insight on how "loaded = true" but the "Freezerstate" was also active meaning the service did try to run; but it got froze/cancelled after starting. (ref. ***mcelog.service details***)
 
 To inspect the service logs i ran `journalctl -u mcelog.service`, it became evident that mcelog.service did start but got instantly cancelled due to a 
 *"AMD Processor family 25: mcelog does not support this processor"*
@@ -34,7 +34,7 @@ I wanted to interact with the service status/properties so i made a command list
 `systemctl is-failed mcelog.service >> FailChecks.txt | systemctl is-active mcelog.service >> FailChecks.txt`
 
 This just returned if mcelog.service was currently failed and if it was currently active; then saved those values into a new FailChecks.txt file.
-Looking back now i shouldve treated those commands like a list instead of a pipeline (`;` instead of `|`), which was not needed due to the second command not using the first commands return. (ref. ***Log Command List***)
+Looking back now i shouldve treated those commands like a list instead of a pipeline (`;` instead of `|`), because a pipeline was not needed due to the second command not using the first commands output. (ref. ***Log Command List***)
 
 Concluding this task, i researched why mcelog.service was interacting with the CPU like this and the answer was that mcelog.service does not run on "modern AMD CPU's due to them not supporting their machine check architecture. 
 I found this very interesting due to the reason of the error was that i was running the VM from a macbook in college, which had a AMD CPU. (ref. ***Troubleshooting Research***)
