@@ -23,7 +23,22 @@ I began by listing all services using `systemctl` then i scrolled through until 
 
 I wanted to check the properties/details of the service before looking at the logs by running `systemctl show mcelog.service` which gave me insight on the "loaded" status but active Freezerstate meaning the service did try to run but it got froze/cancelled post start. (ref. ***mcelog.service details***)
 
-To inspect the service logs i ran `journalctl -u mcelog.service`, it became evident that mcelog.service did start but got instantly cancelled due to a "AMD Processor family 25: mcelof does not support this processor" error (ref. ***mce.service logs***)
+To inspect the service logs i ran `journalctl -u mcelog.service`, it became evident that mcelog.service did start but got instantly cancelled due to a 
+*"AMD Processor family 25: mcelog does not support this processor"*
+ error (ref. ***mce.service logs***)
+
+After reading the logs, i did a daemon restart on the process to see if anything else would be logged but it just logged the same error. (ref. ***Restart Attempt***)
+
+I wanted to interact with the service status/properties so i made a command list running:
+
+`systemctl is-failed mcelog.service >> FailChecks.txt | systemctl is-active mcelog.service >> FailChecks.txt`
+
+This just returned if mcelog.service was currently failed and if it was currently active; then saved those values into a new FailChecks.txt file.
+Looking back now i shouldve treated those commands like a list instead of a pipeline (`;` instead of `|`), which was not needed due to the second command not using the first commands return. (ref. ***Log Command List***)
+
+Concluding this task, i researched why mcelog.service was interacting with the CPU like this and the answer was that mcelog.service does not run on "modern AMD CPU's due to them not supporting their machine check architecture. 
+I found this very interesting due to the reason of the error was that i was running the VM from a macbook in college, which had a AMD CPU. (ref. ***Troubleshooting Research***)
+
 
 <table>
 
