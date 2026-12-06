@@ -48,8 +48,8 @@ I found this very interesting due to the reason of the error was that i was runn
   </tr>
 
   <tr>
-    <td><img src="imgs/distroSea_fedora.png" alt="Distrosea Fedora VM" width="100"></td>
-    <td><img id="plan" src="imgs/project_planNANO.png" alt="Project plan" width="100"></td>
+    <td><a href="imgs/distroSea_fedora.png"><img src="imgs/distroSea_fedora.png" alt="Distrosea Fedora VM" width="100"></a></td>
+    <td><a href="imgs/project_planNANO.png"><img id="plan" src="imgs/project_planNANO.png" alt="Project plan" width="100"></a></td>
 
   </tr>
 
@@ -60,9 +60,9 @@ I found this very interesting due to the reason of the error was that i was runn
   </tr>
 
   <tr> 
-    <td><img src="imgs/service_list1.png" alt="System service list" width="100"></td>
-    <td><img src="imgs/mcelog_details.png" alt="Service Details" width="100"></td>
-    <td><img src="imgs/mcelog_journal.png" alt="Service logs" width="100"></td>
+    <td><a href="imgs/service_list1.png"><img src="imgs/service_list1.png" alt="System service list" width="100"></a></td>
+    <td><a href="imgs/mcelog_details.png"><img src="imgs/mcelog_details.png" alt="Service Details" width="100"></a></td>
+    <td><a href="imgs/mcelog_journal.png"><img src="imgs/mcelog_journal.png" alt="Service logs" width="100"></a></td>
 
   </tr>
 
@@ -73,9 +73,9 @@ I found this very interesting due to the reason of the error was that i was runn
   </tr>
 
   <tr>
-    <td><img src="imgs/mcelog_restarts.png" alt="Restart Service" width="100"></td>
-    <td><img src="imgs/mcelog_flagDualcommand.png" alt="Command list/pipeline "width="100"></td>
-    <td><img src="imgs/mcelog_research.png" alt="Bug Research" width="100"></td>
+    <td><a href="imgs/mcelog_restarts.png"><img src="imgs/mcelog_restarts.png" alt="Restart Service" width="100"></a></td>
+    <td><a href="imgs/mcelog_flagDualcommand.png"><img src="imgs/mcelog_flagDualcommand.png" alt="Command list/pipeline "width="100"></a></td>
+    <td><a href="imgs/mcelog_research.png"><img src="imgs/mcelog_research.png" alt="Bug Research" width="100"></a></td>
     
 
   </tr>
