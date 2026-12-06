@@ -1,0 +1,8 @@
+{
+  "markdown-pdf.styles": [".vscode/markdown-pdf-dark.css"],
+  "markdown-pdf.stylesRelativePathFile": false,
+  "markdown-pdf.printBackground": true,
+  "markdown-pdf.format": "A4",
+  "markdown-pdf.orientation": "landscape",
+  "markdown-pdf.displayHeaderFooter": false
+}

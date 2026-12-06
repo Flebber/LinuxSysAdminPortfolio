@@ -1,0 +1,40 @@
+html,
+body {
+  background: #1e1e1e !important;
+  color: #d4d4d4 !important;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+body {
+  font-size: 9pt;
+  line-height: 1.25;
+}
+
+h1,
+h2,
+h3,
+th {
+  color: #e6e6e6 !important;
+}
+
+a {
+  color: #75beff !important;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #555 !important;
+  padding: 3px 5px;
+  vertical-align: top;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
