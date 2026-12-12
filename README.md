@@ -2,55 +2,60 @@
 
 This repository is a place that i will display my skill and knowledge of Linux System Administration.
 
-## Networking
+## Repository organization
+
+I have seperated different ares of knowledge into their respective folders, which will each include a `PROGRESS.md` displaying the work made. 
+These areas include:
+
+### Bash scripting
+
+- Automation using scripts
+- API interactions via scripts
+- Alert scripts `(if cpu usage = x: ping dashboard etc.)`
+
+### General skills
+
+- Terminal commands
+- Debugging & troubleshooting
+- Using AI in the industry
+- Documenting information
+
+### Home projects
+
+- Bare-metal Linux set-up
+- Crashing then fixing / optimizing "company" server/website etc.
+
+### Networking
 
 - Protocols (UDP, TCP, etc.)
 - Website interaction (Nginx, Commuinication between user -> server)
 
-## Security
+### Security
 
 - Network security
 - System security
 
-## System management
 
-- User management
-- File management
-
-## Standard industry procedures
-
-- Using AI in the industry
-- Documenting information
-
-## Server management
+### Server management
 
 - Graphical server interfaces
 - Virtual machines
 - SSH
 
-## Bash scripting
+### System management
 
-- Automation via scripts
-- Scripts involving API's
-- Alert scripts (if cpu usage = x ping dashboard etc.)
+- User management
+- File management
 
-## General skills
 
-- Terminal commands
-- Debugging & troubleshooting
 
-## Home projects
 
-- Bare-metal Linux set-up
-- Crashing then fixing / optimizing "company" server/website etc.
 
-## Repository organization
 
-I have seperated different ares of work into their respective folders which will each include a PROGRESS.md displaying the work made.
 
 ## Company server
 
-"Company" will mean a 'fake', home made system with industry standard services/user setup running like nginx and groups with permissions etc. This "Company" server will be used to create/troubleshoot and destroy to my hearts content.
+The referenced "Company" is a 'fake', home-made server with industry standard services/user setup running like nginx and groups with permissions etc. This "Company" server will be used to create/troubleshoot and destroy to my hearts content.
 
 ## AI usage
 
