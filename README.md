@@ -15,10 +15,10 @@ These areas include:
 
 ### General skills
 
-- Terminal commands
 - Debugging & troubleshooting
-- Using AI in the industry
 - Documenting information
+- Terminal commands
+- Using AI in the industry
 
 ### Home projects
 
@@ -39,18 +39,14 @@ These areas include:
 ### Server management
 
 - Graphical server interfaces
-- Virtual machines
 - SSH
+- Virtual machines
+
 
 ### System management
 
-- User management
 - File management
-
-
-
-
-
+- User management
 
 
 ## Company server
