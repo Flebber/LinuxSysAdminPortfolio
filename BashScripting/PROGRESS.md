@@ -10,17 +10,17 @@ As an introduction to bash scripting, I wanted to create a script 5 main goals:
 - Write data into a file
 - Print the content in a "Human" way.
 
-With these goals in mind, I entered a Fedora VM using DistroSea and ran `nano test.sh` to begin writing the script.
+With these goals in mind, I entered a Fedora VM using <a href="https://distrosea.com/">DistroSea</a> and ran `nano test.sh` to begin writing the script.
 
 
-Echo statements were used to print strings into the terminal and into a txt file *(Lines 1-4)*. 
-The txt file `"scriptCreatedMe.txt"` was created using `touch` on *Line 2* and contained no data until *Line 3* wrote a string into it.
+`echo` statements were used to print strings in the terminal and into a text file *(Lines 1-4)*.
+The text file `"scriptCreatedMe.txt"` was created using `touch` on *Line 2* and contained no data until *Line 3* wrote a string into it.
 (ref. = ***Basic Script Code***)
 
-I wanted to have the final 2 commands print the string and contents of the file on the same line by piping it `|`, but piping it would not work so i resorted to using seperate commands. 
-Next time i am going to learn bash variables and proper concatinating.
+I wanted the final two commands to print the string and the contents of the file on the same line by using a pipe (`|`), but piping did not work, so I resorted to using separate commands.
+Next time, I am going to learn Bash variables and proper concatenation.
 
-After finishing the script, i ran it using `bash test.sh` and everything outputted perfectly and it only made 1 text file witht he correct content.
+After finishing the script, I ran it using `bash test.sh`; everything displayed correctly, and it created only one text file with the correct content.
 (ref. ***Basic Script Output***)
 <table>
 
