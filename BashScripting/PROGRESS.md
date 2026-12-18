@@ -4,9 +4,20 @@ This document will be focused on scripts and solutions I create using Bash: a un
 (ref. = ***refer to the table***)
 
 ## Basic text/file output script
+As an introduction to bash scripting, I wanted to create a script 5 main goals:
+- Print to the terminal
+- Create a file
+- Write data into a file
+- Print the content in a "Human" way.
 
+With these goals in mind, I entered a Fedora VM using DistroSea and ran `nano test.sh` to begin writing the script.
+
+
+Echo statements were used to print strings into the terminal and into a txt file *(Lines 1-4)*. 
+The txt file `"scriptCreatedMe.txt"` was created using `touch` on *Line 2* and contained no data until *Line 3* wrote a string into it.
 (ref. = ***Basic Script Code***)
 
+(ref. ***Basic Script Output***)
 <table>
 
   <tr>
