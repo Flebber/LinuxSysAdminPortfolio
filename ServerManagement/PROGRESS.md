@@ -6,3 +6,19 @@ This document will show general server actions like server creation, dashboardin
 ## Creation of an Oracle Cloud Server
 
 (ref. = ***project one table***)
+
+<table>
+
+  <tr>
+    <th> Oracle ImageShape
+    <th> Oracle VNIC
+    <th> Oracle VCN
+  </tr>
+
+  <tr>
+    <td><a href="imgs/OracleImage.png"><img src="imgs/OracleImage.png" alt="Oracle Image" width="100"></a></td>
+    <td><a href="imgs/OracleVNIC.png"><img src="imgs/OracleVNIC.png" alt="Oracle VNIC" width="100"></a></td>
+    <td><a href="imgs/OracleVCN.png"><img src="imgs/OracleVCN.png" alt="Oracle VCN" width="100"></a></td>
+  </tr>
+
+</table>
