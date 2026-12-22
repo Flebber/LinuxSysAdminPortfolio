@@ -1,7 +1,7 @@
 # Server Management
 In this document, I will share actions/errors that i made/encountered whilst creating, maintaining and altering servers. 
 This document will show general server actions like server creation, dashboarding etc, whereas the more specific procedures will be recorded in their respective folders: 
-(<a href="../GeneralSkills/DebuggingTroubleshooting/PROGRESS.md">Debugging</a>, <a href="../GeneralSkills/Documenting/PROGRESS.md">Debugging</a> etc.)
+(<a href="../GeneralSkills/DebuggingTroubleshooting/PROGRESS.md">Debugging</a>, <a href="../GeneralSkills/Documenting/PROGRESS.md">Documenting</a> etc.)
 (ref. = ***refer to the table***)
 
 ## Creation of an Oracle Cloud Server
