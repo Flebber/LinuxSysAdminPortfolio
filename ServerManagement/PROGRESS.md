@@ -5,9 +5,10 @@ This document will show general server actions like server creation, dashboardin
 (ref. = ***refer to the table***)
 
 ## Creation of an Oracle Cloud Server
-This project displays the procedure i used to create a working server using **Oracle Cloud**. From setting up the server image and cloud instance; to SSH'ing into the server and reading the directories.
+This project displays the procedure i used to create a working server using <a href="https://cloud.oracle.com/">Oracle Cloud</a>; From setting up the server image and cloud instance; to SSH'ing into the server and reading the directories.
 
-To begin with, I logged into my Oracle Cloud dashboard and started making a Compute Instace. For the image shape, I initially wanted to use an imported fedora image but was limited to the oracle free plan, which doesnt let you import your own images into a bucket etc, so i had to use the *"Oracle Linux 9"* Operating System with a Virtual machine build using: 
+To begin with, I logged into my Oracle Cloud dashboard and started making a Compute Instace. 
+For the image shape, I initially wanted to use an imported fedora image but was limited to the oracle free plan, which doesn't let you import your own images into a bucket etc, so i had to use the *"Oracle Linux 9"* Operating System with a Virtual machine build using: 
 - 1 core OCPU
 - 6GB Memory 
 - 1Gbps network bandwith.
@@ -20,7 +21,7 @@ I configured a Virtual Cloud Network (VCN) with the Ipv4 CIDR Block set to `10.0
 I also created a Virtual Network Interface Card (VNIC) in a public-subnet  so my computer could communicate with the instance over the VCN.
 (ref. ***Oracle VNIC, Subnet***)
 
-After the server's image/VCN and VNIC were configured, I created the instance at `145.241.211.70` with the default Oracle username *"opc"*. The Boot volume was handled automatically with an aloccated size of 47GB's which is more than enough for the **"Company"** in the future.
+After the server's image/VCN and VNIC were configured, I created the instance at `145.241.211.70` with the default Oracle username *"opc"*. The Boot volume was handled automatically with an aloccated size of 47GBs which is more than enough for the **"Company"** in the future.
 
 I downloaded the given private SSH key locally and went into its Windows Security Permissions and saw that:
 - All users could modify the key
@@ -29,9 +30,9 @@ I downloaded the given private SSH key locally and went into its Windows Securit
 ***This means any compromised user could alter and copy the key.***
 (ref. ***SSH Key Unsafe Permissions***)
 
-To counter this, I set my account as the only prinicpal with full control and (following the "Principle of Lowest Privilage") i disabled inheritance so there were no longer any permisions that could expose the key. 
+To counter this I set my account as the only prinicpal with full control and following the "Principle of Lowest Privilage", I disabled inheritance so there were no longer any permisions that could expose the key. 
 
-***Read/Write permissions is all that's needed for SSH usage***
+***Read/Write permissions is all that is needed for SSH usage***
 (ref. ***SSH Key Safe Permissions***)
 
 With all the Server components and SSH key properties configured, I opened Windows Terminal (a modern Command Prompt) and ran the SSH command 
