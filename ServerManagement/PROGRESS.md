@@ -14,12 +14,25 @@ To begin with, I logged into my Oracle Cloud dashboard and started making a Comp
 
 (ref. = ***Oracle Image Shape***)
 
-I configured a Virtual Cloud Network with the Ipv4 CIDR Block set to **10.0.0.0/16** named *"linux-vcn"*. 
+I configured a Virtual Cloud Network (VCN) with the Ipv4 CIDR Block set to `10.0.0.0/16` named *"linux-vcn"*. 
 (ref. ***Oracle VCN***)
 
-I also created a Virtual Network Interface Card and stored it in a public-subnet so the VCN and my computer could communicate
+I also created a Virtual Network Interface Card (VNIC) in a public-subnet  so my computer could communicate with the instance over the VCN.
 (ref. ***Oracle VNIC, Subnet***)
 
+After the server's image/VCN and VNIC were configured, I created the instance at `145.241.211.70` with the default Oracle username *"opc"*. The Boot volume was handled automatically with an aloccated size of 47GB's which is more than enough for the **"Company"** in the future.
+
+I downloaded the given private SSH key locally and went into its Windows Security Permissions and saw that:
+- All users could modify the key
+- Administrators and SYSTEM had *Full Control*
+
+***This means any compromised user could alter and copy the key.***
+(ref. ***SSH Key Unsafe Permissions***)
+
+To counter this, I set my account as the only prinicpal with full control and (following the "Principle of Lowest Privilage") i disabled inheritance so there were no longer any permisions that could expose the key. 
+
+***Read/Write permissions is all that's needed for SSH usage***
+(ref. ***SSH Key Safe Permissions***)
 <table>
 
   <tr>
