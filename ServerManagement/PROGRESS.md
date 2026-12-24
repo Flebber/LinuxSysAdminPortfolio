@@ -8,18 +8,25 @@ This document will show general server actions like server creation, dashboardin
 This project displays the procedure i used to create a working server using **Oracle Cloud**. From setting up the server image and cloud instance; to SSH'ing into the server and reading the directories.
 
 To begin with, I logged into my Oracle Cloud dashboard and started making a Compute Instace. For the image shape, I initially wanted to use an imported fedora image but was limited to the oracle free plan, which doesnt let you import your own images into a bucket etc, so i had to use the *"Oracle Linux 9"* Operating System with a Virtual machine build using: 
-- 1 core OCPU, 
+- 1 core OCPU
 - 6GB Memory 
 - 1Gbps network bandwith.
 
-(ref. = ***project one table***)
+(ref. = ***Oracle Image Shape***)
+
+I configured a Virtual Cloud Network with the Ipv4 CIDR Block set to **10.0.0.0/16** named *"linux-vcn"*. 
+(ref. ***Oracle VCN***)
+
+I also created a Virtual Network Interface Card and stored it in a public-subnet so the VCN and my computer could communicate
+(ref. ***Oracle VNIC, Subnet***)
 
 <table>
 
   <tr>
-    <th> Oracle ImageShape
-    <th> Oracle VNIC
+    <th> Oracle Image Shape
     <th> Oracle VCN
+    <th> Oracle VNIC
+    <th> Subnet
     <th> Oracle Instance Info
   </tr>
 
@@ -27,6 +34,7 @@ To begin with, I logged into my Oracle Cloud dashboard and started making a Comp
     <td><a href="imgs/OracleImage.png"><img src="imgs/OracleImage.png" alt="Oracle Image" width="100"></a></td>
     <td><a href="imgs/OracleVNIC.png"><img src="imgs/OracleVNIC.png" alt="Oracle VNIC" width="100"></a></td>
     <td><a href="imgs/OracleVCN.png"><img src="imgs/OracleVCN.png" alt="Oracle VCN" width="100"></a></td>
+    <td><a href="imgs/subnet.png"><img src="imgs/subnet.png" alt="Subnet" width="100"></a></td>
     <td><a href="imgs/OracleInstanceInfo.png"><img src="imgs/OracleInstanceInfo.png" alt="Oracle Instance Info" width="100"></a></td>
   </tr>
 
