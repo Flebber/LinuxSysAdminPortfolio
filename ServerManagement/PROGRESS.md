@@ -33,6 +33,14 @@ To counter this, I set my account as the only prinicpal with full control and (f
 
 ***Read/Write permissions is all that's needed for SSH usage***
 (ref. ***SSH Key Safe Permissions***)
+
+With all the Server components and SSH key properties configured, I opened Windows Terminal (a modern Command Prompt) and ran the SSH command 
+`ssh -i private-key/file/location opc@145.241.211.70`
+The terminal then returned the SHA256 fingerprint and verified if i wanted to connect.
+(ref. ***SSH Connection Established***)
+
+After connecting i `cd` into the root directory and `ls` to display the files/directories which outputted the factory default linux system files/directories. This verified that the server had been created and initialized correctly.
+(ref. ***Server Directories***)
 <table>
 
   <tr>
