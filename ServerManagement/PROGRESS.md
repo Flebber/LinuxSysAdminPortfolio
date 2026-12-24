@@ -5,6 +5,12 @@ This document will show general server actions like server creation, dashboardin
 (ref. = ***refer to the table***)
 
 ## Creation of an Oracle Cloud Server
+This project displays the procedure i used to create a working server using **Oracle Cloud**. From setting up the server image and cloud instance; to SSH'ing into the server and reading the directories.
+
+To begin with, I logged into my Oracle Cloud dashboard and started making a Compute Instace. For the image shape, I initially wanted to use an imported fedora image but was limited to the oracle free plan, which doesnt let you import your own images into a bucket etc, so i had to use the *"Oracle Linux 9"* Operating System with a Virtual machine build using: 
+- 1 core OCPU, 
+- 6GB Memory 
+- 1Gbps network bandwith.
 
 (ref. = ***project one table***)
 

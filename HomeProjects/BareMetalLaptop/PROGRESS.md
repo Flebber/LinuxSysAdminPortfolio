@@ -5,7 +5,7 @@ Subject description...
 ## Laptop Specs
 **ThinkPad T16 Gen 5 (AMD)**
 
-| Specification | Details |
+
 |---|---|
 | Processor | AMD Ryzen AI 7 PRO 450 |
 | Memory | 32 GB DDR5-5600 (2 × 16 GB) |
