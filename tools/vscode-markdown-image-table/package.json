@@ -1,0 +1,45 @@
+{
+  "name": "markdown-image-table",
+  "displayName": "Markdown Image Table",
+  "description": "Insert dropped images into Markdown HTML table rows.",
+  "version": "1.0.0",
+  "publisher": "local",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Flebber/LinuxSysAdminPortfolio.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onLanguage:markdown"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "Markdown Image Table",
+      "properties": {
+        "markdownImageTable.imageWidth": {
+          "type": "number",
+          "default": 100,
+          "minimum": 1,
+          "description": "Width applied to inserted images."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.3.3",
+    "@vscode/vsce": "^2.22.4"
+  }
+}
