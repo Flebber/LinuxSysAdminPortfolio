@@ -9,24 +9,24 @@ This document showcases the networking challenges I have encountered and the pro
 <table>
 
   <tr>
-    <th> Heading one
-    <th> Heading two
-    <th> Heading two
-    <th> Heading two
+    <th> Port Rule
+    <th> Inbound Rule Type
+    <th> Inbound Protocol/Port Type
+    <th> Terraria Server Established
   </tr>
 
   <tr>
     <td>
-      <a href="imgs/terrariaSERVER.png"><img src="imgs/terrariaSERVER.png" alt="terrariaSERVER" width="100"></a>
+      <a href="imgs/portRULE.png"><img src="imgs/portRULE.png" alt="portRULE" width="100"></a>
     </td>
     <td>
-      <a href="imgs/portRULE.png"><img src="imgs/portRULE.png" alt="portRULE" width="100"></a>
+      <a href="imgs/firewallPROTOCOL.png"><img src="imgs/firewallPROTOCOL.png" alt="firewallPROTOCOL" width="100"></a>
     </td>
     <td>
       <a href="imgs/firewallTYPE.png"><img src="imgs/firewallTYPE.png" alt="firewallTYPE" width="100"></a>
     </td>
     <td>
-      <a href="imgs/firewallPROTOCOL.png"><img src="imgs/firewallPROTOCOL.png" alt="firewallPROTOCOL" width="100"></a>
+      <a href="imgs/terrariaSERVER.png"><img src="imgs/terrariaSERVER.png" alt="terrariaSERVER" width="100"></a>
     </td>
   </tr>
   </tr>
