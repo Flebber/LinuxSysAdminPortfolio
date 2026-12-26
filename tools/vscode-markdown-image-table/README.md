@@ -19,6 +19,8 @@ Multiple selected images are inserted as separate table cells in the same row.
 3. Press `F5`.
 4. In the Extension Development Host, open a Markdown file and drag an image into it.
 
+When testing an installed VSIX, disable or remove the old 1.0.0 copy before installing 1.0.1.
+
 ## Package
 
 ```powershell

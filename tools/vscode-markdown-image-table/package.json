@@ -2,7 +2,7 @@
   "name": "markdown-image-table",
   "displayName": "Markdown Image Table",
   "description": "Insert dropped images into Markdown HTML table rows.",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "publisher": "local",
   "repository": {
     "type": "git",
@@ -19,6 +19,21 @@
     "onLanguage:markdown"
   ],
   "contributes": {
+    "commands": [
+      {
+        "command": "markdownImageTable.insertSelectedImage",
+        "title": "Insert Image Table Row"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "markdownImageTable.insertSelectedImage",
+          "when": "resourceExtname == .png || resourceExtname == .jpg || resourceExtname == .jpeg || resourceExtname == .gif || resourceExtname == .svg || resourceExtname == .webp",
+          "group": "navigation"
+        }
+      ]
+    },
     "configuration": {
       "title": "Markdown Image Table",
       "properties": {
