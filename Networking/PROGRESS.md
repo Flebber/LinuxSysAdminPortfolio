@@ -1,13 +1,13 @@
 # Networking
 
-This document showcases the networking challenges I have encounteredthe projects I have completed, ranging from protocol analysis (HTTPS, TCP, etc.) to network infrastructure design and service hosting.
+This document showcases the networking challenges I've encountered and the projects I have completed; ranging from protocol analysis (HTTPS, TCP, etc.) to network infrastructure design and service hosting.
 (ref. = ***refer to the table***)
 
 ## Terraria Server Port Forwarding
 
-At first i was trivial about including this project into this document, however I think that the procedure of hosting a server on my local computer via port forwarding and configuring the router/firewall rules is worth showcasing.
+At first i was trivial about including this project into my portfolio, however I think the procedure of hosting a server on my local computer via port forwarding and configuring the router/firewall rules is worth showcasing.
 
-By the end of this project i will have a safe, dedicated server hosted from my computer by fowarding incoming network requests to port 7777 on my local PC.
+By the end of this project I will have a safe, dedicated server hosted from my computer by fowarding incoming network requests to port 7777 on my local PC.
 
 First I had to create a port-fowarding rule in my routers advanced settings, I configured the rule to follow these parameters:
 
