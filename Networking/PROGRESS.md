@@ -15,12 +15,18 @@ First I had to create a port-fowarding rule in my routers advanced settings, I c
 
 (ref. = ***Port Rule***)
 
+After creating the port rule on my router, I had to create a new "Inbound Rule" on my firewall to stop it from blocking/interfereing with the traffic that my router directs to MY-IP:7777.
+I set the inbound rule up with Windows "Inbound Rule Wizard" using this config:
+- **TCP or UDP?**: TCP
+- **Specific Local Port:** 7777
+- **Type Of Rule**: Port
+(ref. = ***Inbound Protocol/Port, Inbound Rule Type***)
 <table>
 
   <tr>
     <th> Port Rule
     <th> Inbound Rule Type
-    <th> Inbound Protocol/Port Type
+    <th> Inbound Protocol/Port
     <th> Terraria Server Established
   </tr>
 
