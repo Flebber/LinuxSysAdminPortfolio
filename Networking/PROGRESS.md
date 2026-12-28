@@ -11,7 +11,7 @@ By the end of this project I will have a safe, dedicated server for the multipla
 
 First I had to create a port-fowarding rule in my routers advanced settings, I configured the rule to follow these parameters:
 
-- **Rule Name**: "Terraria" 
+- **Rule Name**: "Terraria"
 - **Device to send traffic to**: (MY-DESKTOP-IPADDR)
 - **External/Internal ports**: 7777/7777
 - **Protocol:** TCP
